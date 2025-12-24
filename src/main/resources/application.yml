@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: spring-with-elastic-search
+  elasticsearch:
+    uris: http://localhost:9200
+    connection-timeout: 10s
+    socket-timeout: 30s
+  data:
+    elasticsearch:
+      repositories:
+        enabled: true
+
+  datasource:
+    username: postgres
+    password: 123
+    url: jdbc:postgresql://localhost:5432/app_db
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
+server:
+  port: 8081
